@@ -1,6 +1,10 @@
-# Sammy Touil
+<p align="center">
+  <img src="./assets/pixel-programmer.svg" alt="Pixel-art programmer wearing headphones at a laptop" width="116" height="116">
+</p>
 
-**Econometrics, applied statistics, and machine learning.**
+<h1 align="center">Sammy Touil</h1>
+
+<p align="center"><strong>Econometrics, applied statistics, and machine learning.</strong></p>
 
 ## 🚀 About me
 
