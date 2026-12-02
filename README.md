@@ -12,9 +12,9 @@ I study economics and management. I use Python and R to explore how economic con
 
 ```python
 class SammyTouil:
-    tools = ("Python", "R")
+    tools = ("Python", "R", "PostgreSQL", "LaTeX")
     interests = ("econometrics", "statistical learning", "quantitative finance")
-    current_work = ("France 2027", "Challenge Data")
+    projects = ("France 2027", "Garmin Health Dashboard", "Challenge Data")
 
     def model_workflow(self):
         return ("define the target", "build a baseline", "test on held-out data")
@@ -25,6 +25,7 @@ class SammyTouil:
 ## 🌱 Featured work
 
 - [**France 2027**](https://github.com/sammytooeasy/sammytooeasy/blob/main/research/france-2027.md) — a research overview on local economic conditions, protests, and electoral behavior.
+- **Garmin Health Dashboard** — built and deployed a dashboard that turns Garmin training data into charts using Python, PostgreSQL, and a web frontend.
 - [**Challenge Data · Asset Allocation Performance Forecasting**](https://challengedata.ens.fr/challenges/167) — the official page for the QRT challenge I’m working on.
 
 ---
@@ -33,14 +34,18 @@ class SammyTouil:
 
 | Role | Contribution |
 | --- | --- |
-| **Independent research · France 2027** | Drafted a pre-analysis plan and a data-source inventory. Prototyped Poisson count models in Python and R. |
-| **Applied machine learning · Challenge Data** | Building and evaluating Python models, with a focus on validation and reproducible experiments. |
+| **Independent research · France 2027** | Derived the Poisson log-likelihood, gradient, and Hessian. Checked numerical estimation with Monte Carlo simulations in Python and prototyped PPML models with two-way fixed effects in R. |
+| **Summer research program · Tsinghua University** | Developed a research plan in AI for science and intelligent computing with faculty guidance. |
+| **Restaurant operations · Twilsons** | Helped roll out a clock-in kiosk and payroll preparation software alongside supplier sourcing and logistics. |
+| **Applied machine learning · Challenge Data** | Built and iterated on a Python training and prediction pipeline and submitted predictions to Challenge 167. |
 
 ## 🗂️ Projects
 
-| [France 2027](https://github.com/sammytooeasy/sammytooeasy/blob/main/research/france-2027.md) | [Challenge Data](https://challengedata.ens.fr/challenges/167) |
+| Project | Implementation |
 | --- | --- |
-| **Research in progress** · The public overview describes the unit of analysis, proposed baseline model and coverage checks. | **Competition project** · A classification problem in systematic investing. The challenge page explains the objective and evaluation metric. |
+| [France 2027](https://github.com/sammytooeasy/sammytooeasy/blob/main/research/france-2027.md) | Poisson estimation in Python and panel-data modeling in R. The public overview explains the research design. |
+| **Garmin Health Dashboard** | Garmin API integration in Python, a PostgreSQL database on Supabase, and an HTML/JavaScript dashboard deployed on Vercel. |
+| [Challenge Data](https://challengedata.ens.fr/challenges/167) | A Python classification pipeline for the QRT asset allocation challenge. |
 
 ## 🌎 Open research
 
