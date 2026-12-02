@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Pixel-art programmer wearing headphones at a laptop</title>
+  <rect x="4" y="4" width="152" height="152" rx="30" fill="#171c37"/>
+  <g shape-rendering="crispEdges">
+    <path d="M56 40h48v8h8v48H48V48h8z" fill="#101426"/>
+    <path d="M56 48h48v16H88v8H64v16h-8z" fill="#36315a"/>
+    <path d="M64 72h32v-8h8v32H64z" fill="#e5aa83"/>
+    <path d="M72 80h8v8h-8zm16 0h8v8h-8z" fill="#171c37"/>
+    <path d="M80 96h16v8H80z" fill="#b97865"/>
+    <path d="M48 56v-8h8V40h48v8h8v8m-64 8v24m64-24v24" fill="none" stroke="#61ecd5" stroke-width="8"/>
+    <path d="M56 104h48v8h16v24H40v-24h16z" fill="#855cf4"/>
+    <path d="M48 108h64v32H48z" fill="#333d6b"/>
+    <path d="M40 136h80v8H40z" fill="#6273a7"/>
+    <path d="m75 117-6 7 6 7m10-14 6 7-6 7" fill="none" stroke="#61ecd5" stroke-width="3"/>
+    <path d="M27 48h16m-8-8v16m94 16h12m-6-6v12m-102 21h8m-4-4v8" stroke="#ffc37b" stroke-width="3"/>
+  </g>
+</svg>
