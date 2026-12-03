@@ -14,7 +14,7 @@ I study economics and management. I use Python and R to explore how economic con
 class SammyTouil:
     tools = ("Python", "R", "PostgreSQL", "LaTeX")
     interests = ("econometrics", "statistical learning", "quantitative finance")
-    projects = ("France 2027", "Garmin Health Dashboard", "Challenge Data")
+    projects = ("France 2027", "Challenge Data")
 
     def model_workflow(self):
         return ("define the target", "build a baseline", "test on held-out data")
@@ -25,7 +25,6 @@ class SammyTouil:
 ## 🌱 Featured work
 
 - [**France 2027**](https://github.com/sammytooeasy/sammytooeasy/blob/main/research/france-2027.md) — a research overview on local economic conditions, protests, and electoral behavior.
-- **Garmin Health Dashboard** — built and deployed a dashboard that turns Garmin training data into charts using Python, PostgreSQL, and a web frontend.
 - [**Challenge Data · Asset Allocation Performance Forecasting**](https://challengedata.ens.fr/challenges/167) — the official page for the QRT challenge I’m working on.
 
 ---
@@ -44,7 +43,6 @@ class SammyTouil:
 | Project | Implementation |
 | --- | --- |
 | [France 2027](https://github.com/sammytooeasy/sammytooeasy/blob/main/research/france-2027.md) | Poisson estimation in Python and panel-data modeling in R. The public overview explains the research design. |
-| **Garmin Health Dashboard** | Garmin API integration in Python, a PostgreSQL database on Supabase, and an HTML/JavaScript dashboard deployed on Vercel. |
 | [Challenge Data](https://challengedata.ens.fr/challenges/167) | A Python classification pipeline for the QRT asset allocation challenge. |
 
 ## 🌎 Open research
